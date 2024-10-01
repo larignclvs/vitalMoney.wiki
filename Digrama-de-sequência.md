@@ -1,7 +1,15 @@
-UC - 3 Comprar uma ação  
+UC - 01 Fazer cadastro  
 
-![UC-03](https://github.com/user-attachments/assets/e3d3c6fd-c449-4d92-9ca7-a6ef8ff64072)
+![UC - 01](https://github.com/user-attachments/assets/2a812068-d153-447c-81c0-bad9b0cd6c13)  
 
+UC - 02 Fazer login  
+
+![UC -02](https://github.com/user-attachments/assets/14f01188-fa06-4135-b964-bb4244e34bb4)
+
+
+UC - 3 Compra de uma ação  
+
+![UC-03](https://github.com/user-attachments/assets/e3d3c6fd-c449-4d92-9ca7-a6ef8ff64072)  
 
 
 UC - 04 Venda de uma ação  
@@ -9,14 +17,18 @@ UC - 04 Venda de uma ação
 ![UC-04](https://github.com/user-attachments/assets/8fdbf6d0-cc3f-445e-9d90-31d0d0523fff)  
 
 
-
-
-
+UC - 05 Manipular carteira de ações  
+![UC - 05](https://github.com/user-attachments/assets/9aed3b43-93f1-4f21-a81b-2200f4896d03)
 
 
 UC- 06 Visualizar carteira de ações  
 
 ![UC-06](https://github.com/user-attachments/assets/576993fb-678e-4d9b-bdeb-b856c4791b64)  
+
+
+UC - 07 Ajudar o cliente a investir  
+
+![UC - 07](https://github.com/user-attachments/assets/11f2c86f-5175-4b53-ab11-53380bd82464)
 
 
 UC - 08 Visualizar gráficos  
