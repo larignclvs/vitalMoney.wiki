@@ -9,12 +9,14 @@ UC - 02 Fazer login
 
 UC - 03 Compra de uma ação  
 
-![UC-03](https://github.com/user-attachments/assets/e3d3c6fd-c449-4d92-9ca7-a6ef8ff64072)  
+![UC-03](https://github.com/user-attachments/assets/28ad0ee7-0011-4ff0-847b-7f29b708b629)
+
 
 
 UC - 04 Venda de uma ação  
 
-![UC-04](https://github.com/user-attachments/assets/8fdbf6d0-cc3f-445e-9d90-31d0d0523fff)  
+![UC-04](https://github.com/user-attachments/assets/13eb6caa-e9d6-4097-a0b1-9feed35935b7)
+
 
 
 UC - 05 Manipular carteira de ações  
