@@ -6,4 +6,14 @@ UC - 3 Comprar uma ação
 
 UC - 04 Venda de uma ação  
 
-![UC-04](https://github.com/user-attachments/assets/8fdbf6d0-cc3f-445e-9d90-31d0d0523fff)
+![UC-04](https://github.com/user-attachments/assets/8fdbf6d0-cc3f-445e-9d90-31d0d0523fff)  
+
+
+
+
+
+
+
+UC- 06 Visualizar carteira de ações  
+
+![UC-06](https://github.com/user-attachments/assets/576993fb-678e-4d9b-bdeb-b856c4791b64)
