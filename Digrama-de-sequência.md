@@ -7,7 +7,7 @@ UC - 02 Fazer login
 ![UC -02](https://github.com/user-attachments/assets/14f01188-fa06-4135-b964-bb4244e34bb4)
 
 
-UC - 3 Compra de uma ação  
+UC - 03 Compra de uma ação  
 
 ![UC-03](https://github.com/user-attachments/assets/e3d3c6fd-c449-4d92-9ca7-a6ef8ff64072)  
 
