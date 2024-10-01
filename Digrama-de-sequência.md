@@ -16,4 +16,11 @@ UC - 04 Venda de uma ação
 
 UC- 06 Visualizar carteira de ações  
 
-![UC-06](https://github.com/user-attachments/assets/576993fb-678e-4d9b-bdeb-b856c4791b64)
+![UC-06](https://github.com/user-attachments/assets/576993fb-678e-4d9b-bdeb-b856c4791b64)  
+
+
+UC - 08 Visualizar gráficos  
+
+![UC - 08 (1)](https://github.com/user-attachments/assets/b54a649e-8340-4d6a-8dd9-0957df60ae74)
+
+
