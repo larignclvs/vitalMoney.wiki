@@ -1,6 +1,8 @@
 UC - 3 Comprar uma ação  
 
-![image](https://github.com/user-attachments/assets/118f4f26-683f-483e-be23-a55faf5eb92a)
+![UC-03](https://github.com/user-attachments/assets/e3d3c6fd-c449-4d92-9ca7-a6ef8ff64072)
+
+
 
 UC - 04 Venda de uma ação  
 
