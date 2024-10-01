@@ -1,6 +1,6 @@
 UC - 01 Fazer cadastro  
 
-![UC - 01](https://github.com/user-attachments/assets/2a812068-d153-447c-81c0-bad9b0cd6c13)  
+![UC - 01 (1)](https://github.com/user-attachments/assets/3a4fc19d-1d93-4a25-bc00-6b41c17b8977)
 
 UC - 02 Fazer login  
 
@@ -18,7 +18,9 @@ UC - 04 Venda de uma ação
 
 
 UC - 05 Manipular carteira de ações  
-![UC - 05](https://github.com/user-attachments/assets/9aed3b43-93f1-4f21-a81b-2200f4896d03)
+ 
+![UC - 05 (1)](https://github.com/user-attachments/assets/95a65e6f-a79d-4176-a739-b9761ae8a1ae)
+
 
 
 UC- 06 Visualizar carteira de ações  
