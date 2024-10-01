@@ -21,6 +21,12 @@ UC- 06 Visualizar carteira de ações
 
 UC - 08 Visualizar gráficos  
 
-![UC - 08 (1)](https://github.com/user-attachments/assets/b54a649e-8340-4d6a-8dd9-0957df60ae74)
+![UC - 08 (1)](https://github.com/user-attachments/assets/b54a649e-8340-4d6a-8dd9-0957df60ae74)  
+
+
+UC - 09 Visualizar Extrato da Ação  
+
+![UC - 09](https://github.com/user-attachments/assets/88a32a2a-5551-4b44-a716-3e8c68b5dbef)
+
 
 
