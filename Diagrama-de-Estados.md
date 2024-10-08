@@ -1,2 +1,3 @@
 ### Classe Extrato  
-![Extrato drawio](https://github.com/user-attachments/assets/9b0a3bed-c8fe-4622-a37e-cd3df4a6b2b5)
+
+![Extrato drawio (1)](https://github.com/user-attachments/assets/230b5b09-1af8-4c24-a1e9-c4e7ce3b7cc3)
