@@ -5,5 +5,5 @@
 
 ### Classe Gráfico Ação  
 
-![VisualizarGrafico drawio](https://github.com/user-attachments/assets/ec77f97a-1100-40c3-800e-1ebd12972c60)
+![VisualizarGrafico drawio (1)](https://github.com/user-attachments/assets/98b44e1a-dfa7-433c-b2e7-e98927e68c9d)
 
