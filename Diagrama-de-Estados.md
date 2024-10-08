@@ -11,11 +11,13 @@
 ![Ajuda drawio](https://github.com/user-attachments/assets/4cab76ab-ed61-4a40-ad72-7902193e968b)
 
 
-
 ### Classe Ordem
 ![Ordem drawio (1)](https://github.com/user-attachments/assets/d80a5b78-3ea1-4a94-a051-c74b4050bcba)
 
-### Classe Ações  
+### Classe Acoes
+![Acao drawio](https://github.com/user-attachments/assets/cf566730-ca1b-479f-80a0-d69249e34a14)
+
+### Classe Carteira  
 
 ![image (1)](https://github.com/user-attachments/assets/123ff487-f8ad-4115-b9cf-d56bdefa246a)  
 
