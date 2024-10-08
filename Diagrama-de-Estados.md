@@ -15,3 +15,15 @@
 ### Classe Ordem
 ![Ordem drawio (1)](https://github.com/user-attachments/assets/d80a5b78-3ea1-4a94-a051-c74b4050bcba)
 
+### Classe Ações  
+
+![image (1)](https://github.com/user-attachments/assets/123ff487-f8ad-4115-b9cf-d56bdefa246a)  
+
+### Classe Cliente  
+
+![image](https://github.com/user-attachments/assets/bd3c5cbc-582f-4be8-b074-8e8890f57adc)
+
+
+
+
+
