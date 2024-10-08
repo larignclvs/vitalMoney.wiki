@@ -1,3 +1,8 @@
 ### Classe Extrato  
 
-![Extrato drawio (1)](https://github.com/user-attachments/assets/230b5b09-1af8-4c24-a1e9-c4e7ce3b7cc3)
+
+
+### Classe Gráfico Ação  
+
+![VisualizarGrafico drawio](https://github.com/user-attachments/assets/ec77f97a-1100-40c3-800e-1ebd12972c60)
+
