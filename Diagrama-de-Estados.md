@@ -1,14 +1,17 @@
 ### Classe Extrato  
 
-![Extrato drawio (2)](https://github.com/user-attachments/assets/729fc056-3f93-42aa-b5cf-7522c0f3ffe7)
+![Extrato-att drawio](https://github.com/user-attachments/assets/10c944f9-19db-413f-a1bd-c39fc27bcc25)
+
 
 ### Classe Gráfico Ação  
 
-![VisualizarGrafico drawio (1)](https://github.com/user-attachments/assets/98b44e1a-dfa7-433c-b2e7-e98927e68c9d)  
+![grafico-att drawio](https://github.com/user-attachments/assets/cd100722-7ce3-4941-81cf-b66ed948492f)
+
 
 ### Classe Ajuda  
 
-![Ajuda drawio](https://github.com/user-attachments/assets/4cab76ab-ed61-4a40-ad72-7902193e968b)
+![ajuda-att drawio](https://github.com/user-attachments/assets/285a7a13-10a0-4005-bbb0-57ae67bd6906)
+
 
 
 ### Classe Ordem
