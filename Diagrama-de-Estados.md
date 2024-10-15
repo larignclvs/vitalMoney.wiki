@@ -18,7 +18,8 @@
 ![Ordem drawio (1)](https://github.com/user-attachments/assets/d80a5b78-3ea1-4a94-a051-c74b4050bcba)
 
 ### Classe Acoes
-![Acao drawio](https://github.com/user-attachments/assets/cf566730-ca1b-479f-80a0-d69249e34a14)
+![Acao drawio](https://github.com/user-attachments/assets/6c8a7387-457b-4ea6-91f6-9b1b494225be)
+
 
 ### Classe Carteira  
 
