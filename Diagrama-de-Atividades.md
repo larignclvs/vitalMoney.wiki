@@ -6,9 +6,9 @@
 ![Ajuda drawio (1)](https://github.com/user-attachments/assets/5c646d50-5981-4601-a9b0-191a878c87b1)  
 
 
-## Visualização
+## Visualização de gráficos  
 ![Visualizacao drawio (2)](https://github.com/user-attachments/assets/0c8fac2d-e6d3-46e0-949f-580f707264e3)
- de gráficos  
+
 
 
 
