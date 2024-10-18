@@ -24,11 +24,12 @@
 
 ### Classe Carteira  
 
-![image (1)](https://github.com/user-attachments/assets/123ff487-f8ad-4115-b9cf-d56bdefa246a)  
+![image (1)](https://github.com/user-attachments/assets/f33963cd-068e-4fad-890b-ce01eca29833) 
 
 ### Classe Cliente  
 
-![image](https://github.com/user-attachments/assets/bd3c5cbc-582f-4be8-b074-8e8890f57adc)
+![image (2)](https://github.com/user-attachments/assets/72053b3e-1c2a-4313-a461-cd277cbb9d53)
+
 
 
 
