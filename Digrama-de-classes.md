@@ -1,2 +1,3 @@
 
-![diagrama de classes vitalMoney](https://github.com/user-attachments/assets/87bb4355-a9ff-4b2e-a716-b0f0189956bb)
+
+![diagrama de classes vitalMoney](https://github.com/user-attachments/assets/580e55d5-2e4e-4785-95b0-ad6b80c625b5)
