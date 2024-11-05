@@ -12,8 +12,16 @@
 ![Ajuda drawio (1)](https://github.com/user-attachments/assets/5c646d50-5981-4601-a9b0-191a878c87b1)  
 
 
+## Visualização do extrato da ação  
+
+![extrato drawio (5)](https://github.com/user-attachments/assets/83a5395d-8fc2-4339-8d03-068014d0115f)
+
+
+
 ## Visualização de gráficos de ação  
-![graficos drawio](https://github.com/user-attachments/assets/6abed00c-6cb8-4110-84e1-d890a8e9ae5e)
+
+![visualizacaograficos drawio](https://github.com/user-attachments/assets/a4689446-b0c2-4012-9ee8-952b160b06e8)
+
 
 
 ## Manipulação da carteira
