@@ -1,8 +1,11 @@
 ## Login e Cadastro 
 ![Login e Cadastro](https://github.com/user-attachments/assets/6161ef89-0911-4d84-ae0a-fe4b70be90ee)
 
-## Pedido de ordem 
-![OC e OV_diagrama de atividades drawio](https://github.com/user-attachments/assets/e7196824-1a7e-4a35-a6ac-010468a08729)
+## Pedido de ordem de venda
+![Diagrama de atividades_OV drawio](https://github.com/user-attachments/assets/36fcfc97-7e03-4cfe-aeb8-d95b46fd15d3)
+
+## Pedido de ordem de compra
+![OC_diagrama atividades drawio](https://github.com/user-attachments/assets/61cf7f10-0dea-4d21-9d94-710cd3429c52)
 
 
 ## Ajuda ao cliente  
