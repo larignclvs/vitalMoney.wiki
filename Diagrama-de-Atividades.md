@@ -27,10 +27,11 @@
 ![visualizacaograficos drawio](https://github.com/user-attachments/assets/a4689446-b0c2-4012-9ee8-952b160b06e8)
 
 
-##Visualização da carteira
+## Visualização da carteira
 ![Visualizar Carteira](https://github.com/user-attachments/assets/8410441f-3542-4b88-9c05-0228261effad)
 
 ## Manipulação da carteira
-![Manipulação](https://github.com/user-attachments/assets/84820493-3641-4dae-9e84-11e8a8f221c0)
+![Manipulação](https://github.com/user-attachments/assets/b0a70fab-b190-4947-b6a4-9ae03f8be109)
+
 
 
