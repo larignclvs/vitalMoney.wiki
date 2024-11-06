@@ -1,6 +1,9 @@
 ## Login
 ![Login](https://github.com/user-attachments/assets/2261bb8f-eafd-4cd6-878f-2af9345ea22b)
 
+## Cadastro
+![Cadastro](https://github.com/user-attachments/assets/5d5c2504-26a9-4afb-aa2e-f971ebde9166)
+
 ## Pedido de ordem de venda
 ![Diagrama de atividades_OV drawio](https://github.com/user-attachments/assets/36fcfc97-7e03-4cfe-aeb8-d95b46fd15d3)
 
